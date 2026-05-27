@@ -1,0 +1,185 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #10777a);
+    min-height: 100vh;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background: white;
+    padding: 30px; 
+    width: 320px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.card input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+.card button {
+    width: 100%;
+    padding: 10px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.error {
+    color: red;
+}
+
+header {
+    background: #fff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logout {
+    text-decoration: none;
+    color: red;
+}
+
+.container {
+    padding: 20px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.add-task {
+    display: flex;
+    gap: 10px;
+}
+
+.add-task input {
+    flex: 1;
+    padding: 10px;
+}
+
+.task-box {
+    background: white;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.task-bar {
+    width: 6px;
+    height: 40px;
+    background: #667eea; /* THIS IS THE BLUE BAR */
+    margin-right: 10px;
+    border-radius: 5px;
+}
+
+.actions {
+    display: flex;
+    gap: 5px;
+}
+
+.actions input {
+    width: 120px;
+}
+.status {
+    margin-left: 10px;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+.Pending {
+    background: #ffeaa7;
+    color: #2d3436;
+}
+
+.Completed {
+    background: #55efc4;
+    color: #006266;
+}
+.deadline {
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.days {
+    color: #0984e3;
+    margin-left: 8px;
+}
+
+.today {
+    color: #e17055;
+    margin-left: 8px;
+    font-weight: bold;
+}
+
+.overdue {
+    color: #d63031;
+    margin-left: 8px;
+    font-weight: bold;
+}
+/* MODAL BACKGROUND */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+/* SHOW MODAL */
+.modal:target {
+    display: flex;
+}
+
+/* MODAL BOX */
+.modal-content {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* INPUTS */
+.modal-content input,
+.modal-content select {
+    width: 90%;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+/* BUTTON */
+.modal-content button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+}
+
+/* CLOSE BUTTON */
+.close {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: red;
+}

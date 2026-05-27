@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Task</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>✏️ Edit Task</h2>
+
+    <form method="POST" class="add-task">
+
+        <input type="text"
+               name="task"
+               value="{{ task.text }}"
+               required>
+
+        <input type="date"
+               name="deadline"
+               value="{{ task.deadline }}"
+               required>
+
+        <select name="status">
+
+            <option value="Pending"
+            {% if task.status == "Pending" %}selected{% endif %}>
+            ⏳ Pending
+            </option>
+
+            <option value="Completed"
+            {% if task.status == "Completed" %}selected{% endif %}>
+            ✅ Completed
+            </option>
+
+        </select>
+
+        <button>Update Task ✅</button>
+
+    </form>
+
+    <br>
+    <a href="/dashboard">⬅ Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>
